@@ -1,0 +1,1 @@
+Here should be some documantation of the several lessons and some details of the sprints.
